@@ -235,7 +235,7 @@ To perform behavioral analysis, run:
 python d_BehavAnalysis_module.py inputs.json
 ```
 
-### 2.6 - Module 5: Hierarchical Bayesian Modelling (HSSM)
+### 2.6 - Module 5: Hierarchical Sequential Sampling Modelling (HSSM)
 
 Where module 4 fits a separate drift-diffusion model **per subject**, this module fits **one
 hierarchical Bayesian DDM across all subjects at once**. Drift rate is modelled as a function of
